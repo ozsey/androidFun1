@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dicoding Events</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="menu_home">Home</string>
+    <string name="menu_upcoming">Upcoming</string>
+    <string name="menu_finished">Finished</string>
+    <string name="menu_search">Search</string>
+    
+    <!-- Home Fragment -->
+    <string name="home_upcoming_title">Upcoming Events</string>
+    <string name="home_finished_title">Finished Events</string>
+    
+    <!-- Detail Activity -->
+    <string name="detail_organizer">Organizer</string>
+    <string name="detail_time">Event Time</string>
+    <string name="detail_quota">Remaining Quota</string>
+    <string name="detail_description">Description</string>
+    <string name="detail_register_button">Register Now</string>
+    <string name="detail_quota_format">%d slots available</string>
+    
+    <!-- Search -->
+    <string name="search_hint">Search events…</string>
+    <string name="search_no_results">No events found</string>
+    
+    <!-- Loading & Error -->
+    <string name="loading">Loading…</string>
+    <string name="error_load_data">Failed to load data</string>
+    <string name="error_no_internet">No internet connection</string>
+    <string name="retry">Retry</string>
+    
+    <!-- Empty States -->
+    <string name="empty_events">No events available</string>
+    <string name="empty_search">Start searching for events</string>
+</resources>

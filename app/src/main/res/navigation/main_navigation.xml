@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_navigation"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.sample.androidfundamental1.ui.home.HomeFragment"
+        android:label="@string/menu_home" />
+
+    <fragment
+        android:id="@+id/navigation_upcoming"
+        android:name="com.sample.androidfundamental1.ui.upcoming.UpcomingFragment"
+        android:label="@string/menu_upcoming" />
+
+    <fragment
+        android:id="@+id/navigation_finished"
+        android:name="com.sample.androidfundamental1.ui.finished.FinishedFragment"
+        android:label="@string/menu_finished" />
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.sample.androidfundamental1.ui.search.SearchFragment"
+        android:label="@string/menu_search" />
+
+</navigation>
